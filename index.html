@@ -1,11 +1,122 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>Trang cá nhân</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>👋 Nguyễn Trung Nhẫn - Profile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <h1>Xin chào, mình là Nhẫn 👋</h1>
-  <p>Đây là trang profile của mình trên GitHub Pages!</p>
+<body class="bg-gray-100 text-gray-800">
+  <!-- Header -->
+  <header class="text-center py-10 bg-gradient-to-r from-indigo-500 to-purple-600 text-white">
+    <img src="https://avatars.githubusercontent.com/u/12721256?v=4" alt="avatar" class="w-32 h-32 rounded-full mx-auto border-4 border-white shadow-lg">
+    <h1 class="text-3xl font-bold mt-4">👋 Xin chào! Mình là Nguyễn Trung Nhẫn</h1>
+    <p class="mt-2">
+      💻 Lập trình viên Fullstack <br>
+      🔧 Đam mê xây dựng sản phẩm với Next.js, Node.js, .NET, Strapi, React Native và Docker <br>
+      📍 TP. Hồ Chí Minh, Việt Nam
+    </p>
+  </header>
+
+  <main class="max-w-4xl mx-auto p-6 space-y-10">
+    <!-- Giới thiệu -->
+    <section>
+      <h2 class="text-2xl font-bold mb-3">🧭 Giới thiệu nhanh</h2>
+      <ul class="list-disc list-inside space-y-2">
+        <li>🔭 Kinh nghiệm fullstack, tham gia nhiều dự án thực tế</li>
+        <li>🌱 FPT Software, FPT Smart Cloud, sáng lập <strong>uyu.vn</strong></li>
+        <li>🚀 Yêu thích CI/CD, hệ thống phân tán, tối ưu hiệu năng & bảo mật</li>
+        <li>🧠 Luôn học hỏi và thử nghiệm công nghệ mới</li>
+      </ul>
+    </section>
+
+    <!-- Kinh nghiệm -->
+    <section>
+      <h2 class="text-2xl font-bold mb-3">💼 Kinh nghiệm nổi bật</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="font-semibold">🌐 Vietnam Tickets (03/2025 - 06/2025)</h3>
+          <p class="italic">→ Fullstack Web Developer</p>
+          <ul class="list-disc list-inside">
+            <li>Phát triển website đặt vé & CMS (Next.js, Strapi, Docker)</li>
+            <li>Tối ưu SEO, UX, quản lý media, phân quyền frontend</li>
+            <li>Triển khai toàn bộ hệ thống trên VPS với Docker Compose</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold">🚀 5Canh SoftTech (09/2024 - 03/2025)</h3>
+          <p class="italic">→ Founder & Fullstack Developer</p>
+          <ul class="list-disc list-inside">
+            <li>Xây dựng nền tảng thiết kế web kéo thả <strong>uyu.vn</strong></li>
+            <li>Kết hợp Next.js, Typescript, Strapi, Redis, CI/CD</li>
+            <li>Triển khai marketing: Google Ads & Facebook Ads</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold">💼 FPT Smart Cloud (2022 - 2024)</h3>
+          <p class="italic">→ Kỹ sư R&D phần mềm</p>
+          <ul class="list-disc list-inside">
+            <li>Phát triển dashboard dữ liệu (React, NodeJS, Strapi, Vega chart)</li>
+            <li>Làm việc với DB: Clickhouse, Trino, kết nối S3</li>
+            <li>Triển khai Docker + Kubernetes</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold">🏢 FPT Software (2022)</h3>
+          <p class="italic">→ .NET Developer</p>
+          <ul class="list-disc list-inside">
+            <li>Xây dựng component, tối ưu e-commerce</li>
+            <li>Bảo trì hệ thống khách hàng với Sitecore Framework</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kỹ năng -->
+    <section>
+      <h2 class="text-2xl font-bold mb-3">🧰 Kỹ năng</h2>
+      <div class="space-y-2">
+        <p><strong>Frontend:</strong> Next.js • ReactJS • TailwindCSS • Framer Motion</p>
+        <p><strong>Backend:</strong> Node.js • .NET • Redis • Strapi</p>
+        <p><strong>Database:</strong> Clickhouse • MySQL • PostgreSQL • Trino • MongoDB • Cube.js</p>
+        <p><strong>Khác:</strong> Docker • Kubernetes • Gitlab CI/CD • JWT • S3 • RESTful API • VPS</p>
+      </div>
+    </section>
+
+    <!-- Dự án -->
+    <section>
+      <h2 class="text-2xl font-bold mb-3">📌 Một vài dự án cá nhân</h2>
+      <ul class="list-disc list-inside space-y-2">
+        <li><a href="https://uyu.vn" target="_blank" class="text-indigo-600 font-semibold">uyu.vn</a> – Trình tạo website kéo thả (Next.js, Strapi, Redis, CI/CD)</li>
+        <li><strong>VoiceNET Library</strong> – Thư viện đào tạo ra lệnh bằng giọng nói (.NET Core, ML.NET)</li>
+        <li><strong>FaceDia</strong> – App chẩn đoán da mặt (React Native, Java, Azure)</li>
+      </ul>
+    </section>
+
+    <!-- GitHub Stats -->
+    <section class="text-center">
+      <h2 class="text-2xl font-bold mb-3">📈 Thống kê GitHub</h2>
+      <div class="flex flex-col md:flex-row justify-center gap-4">
+        <img src="https://github-readme-stats.vercel.app/api?username=nhannt201&show_icons=true&theme=radical" class="rounded-lg shadow">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nhannt201&layout=compact&theme=radical" class="rounded-lg shadow">
+      </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section>
+      <h2 class="text-2xl font-bold mb-3">📫 Liên hệ</h2>
+      <ul class="list-disc list-inside">
+        <li>Email: <a href="mailto:trungnhan21.12@gmail.com" class="text-indigo-600">trungnhan21.12@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/nhannt201" target="_blank" class="text-indigo-600">github.com/nhannt201</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="text-center py-6 bg-gray-200 mt-10">
+    <p class="text-sm">© 2025 Nguyễn Trung Nhẫn | GitHub Pages Profile</p>
+  </footer>
 </body>
 </html>
